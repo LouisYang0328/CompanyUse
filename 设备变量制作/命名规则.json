@@ -1,0 +1,24 @@
+{
+  "case": "upper",
+  "rules": [
+    {
+      "match": "任务号",
+      "template": "{方向}_TASKNO_{站台}",
+      "enabled": true
+    }
+  ],
+  "block_prefixes": [
+    {
+      "db": 600,
+      "prefix": "PLC_STATUS"
+    },
+    {
+      "db": 601,
+      "prefix": "WCS"
+    },
+    {
+      "db": 602,
+      "prefix": "PLC"
+    }
+  ]
+}

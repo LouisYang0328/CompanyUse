@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+~$*
+
+# Saved connections, database history and connection shortcuts
+/数据库软件/**/[Ss]et.ini
+/数据库软件/**/*.mdb
+/数据库软件/**/[Ii]nfo.rar
+/数据库软件/**/*.[Uu][Dd][Ll]
